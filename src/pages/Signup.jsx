@@ -27,7 +27,7 @@ const handleSubmit = async (e) => {
     console.log(result.user);
 
 toast.success("Account Created Successfully");
-    navigate("/");
+    navigate("/dashboard");
   } catch (error) {
     console.log(error.message);
    toast.error(error.message);

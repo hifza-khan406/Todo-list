@@ -1,0 +1,7 @@
+.btn-light {
+  transition: 0.3s;
+}
+
+.btn-light:hover {
+  transform: scale(1.05);
+}
